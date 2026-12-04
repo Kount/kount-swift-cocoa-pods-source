@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'KountSDK'
-  s.version          = '5.0.1'
+  s.version          = '5.1.0'
   s.summary          = 'KountSDK collects data from device and iOS app.'
   s.description      = 'KountSDK for iOS helps integrate Kount fraud fighting solution into your iOS app.'
   s.homepage         = 'https://github.com/Kount/kount-swift-cocoa-pods-source'
@@ -19,4 +19,5 @@ Pod::Spec.new do |s|
   s.swift_version    = '5.0'
   s.vendored_frameworks = 'xcframeworks/KountSDK.xcframework'
   s.resources = 'Resources/PrivacyInfo.xcprivacy'
+  s.user_target_xcconfig = { 'SWIFT_INCLUDE_PATHS' => '$(inherited) "${PODS_XCFRAMEWORKS_BUILD_DIR}/KountSDK"' }
 end
